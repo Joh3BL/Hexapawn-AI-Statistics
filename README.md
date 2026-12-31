@@ -4,8 +4,6 @@ This project is about an *AI* project I did in school recently. Whenever I refer
 
 If anyone is **interested in using this in any way**, you are more than welcome to.
 
-**Note: You can click most code blocks as a link.**
-
 ## Background
 
 I made this project to try and find good strategies for how to train the *AI* so it would learn **fast and efficiently** for a gangme we were studying. The project didn't start as ambitious as has later became, so I apologize in advance for the spaghetti code with global variables that are declared in somewhat random places.
